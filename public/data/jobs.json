@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-23T17:22:36.423Z",
+  "updated_at": "2026-12-01T21:16:00Z",
   "jobs": [
     {
       "id": "historical-2026-11-01",
@@ -365,6 +365,39 @@
       "status": "unverified",
       "eligibility": "unverified",
       "freshness": "confirmed"
+    },
+    {
+      "id": "nikkiso-product-management-intern-2026-4528",
+      "company": "Nikkiso Clean Energy & Industrial Gases",
+      "title": "Product Management Intern",
+      "season": "spring",
+      "location": "Huntington Beach, CA",
+      "work_mode": "onsite",
+      "apply_url": "https://careers-nikkiso.icims.com/jobs/4528/product-management-intern/job",
+      "source": "Employer iCIMS; Simplify and Intern-list Nov 25 listing",
+      "overview": "Market research, product KPI tracking, sales support and product lifecycle shadowing.",
+      "why_fit": "Product analytics, workflow automation, engineering background and cross-functional coordination.",
+      "relevant_experiences": [
+        "Product management internships",
+        "Analytics and workflow automation",
+        "Engineering coursework"
+      ],
+      "gaps": [
+        "Start and end dates and weekly hours unverified; spring classification tentative.",
+        "Industrial manufacturing and pump knowledge preferred."
+      ],
+      "fit_score": 8.7,
+      "compensation": "$22/hr",
+      "hourly_pay": 22,
+      "hours": "Unverified",
+      "start_date": null,
+      "end_date": null,
+      "posted_at": "2026-11-25",
+      "first_seen_at": "2026-12-01T21:16:00Z",
+      "last_verified_at": "2026-12-01",
+      "status": "unverified",
+      "eligibility": "unverified",
+      "freshness": "unverified"
     }
   ]
 }
